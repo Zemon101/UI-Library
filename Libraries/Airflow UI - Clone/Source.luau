@@ -19582,4 +19582,5 @@ end
 return Library
 end)()
 
+-- Return Library to loadstring()
 return Library
